@@ -1,0 +1,48 @@
+= Sviluppo Software Portobello POS=
+
+Benvenuti nell'area di sviluppo software di [http://portobellomodena.it Portobello - l'emporio sociale di Modena].
+Tramite questo sito è possibile:
+* Annotare i difetti riscontrati e le funzionalità mancanti
+* Organizzare i compiti di sviluppo in base alle priorità
+* Suddividere le mansioni tra le persone che collaborano allo sviluppo
+* Catalogare le attività in base ad obiettivi con diverse scadenze ("pietre miliari" o "milestone").
+
+=== Pagine utili ===
+* Riepilogo dei ticket aperti suddivisi per pietra miliare: {3}.
+* [[Manuale utente]], indice del manuale da cui è possibile accedere a tutte le pagine di aiuto
+* [[Installazione]], guida su come installare Portobello POS.
+* [[Team di sviluppo]], sei il benvenuto!
+
+== Cos'è Portobello POS ==
+L'acronimo inglese P.O.S. sta per Point Of Sale, ovvero punto vendita. Portobello POS gestisce il terminale di cassa, il magazzino e l'anagrafica clientela per conto dell'Emportio Sociale di Modena Portobello. 
+
+Per ulteriori dettagli riguardo al progetto di emporio sociale, si rimanda al sito ufficiale: http://www.portobellomodena.it.
+
+La '''gestione magazzino''' consente di creare "Prodotti" dotati di codice a barre, modificarne il numero ed il costo in punti. Il prodotto in sè non ha alcuna memoria della sua provenienza: non facciamo distinzione tra un barattolo di passata donato dalla Coop o dall'Esselunga. 
+Entrate ed uscite vengono invece memorizzate in "Transazioni", che tengono conto sia del cliente che preleva un articolo, sia del donatore che lo contribuisce, a seconda che siano transazioni rispettivamente in uscita o in entrata. 
+
+La '''gestione casse''' si occupa della contabilità delle tessere clienti, notificando il numero di punti a disposizione, il costo di ogni articolo e compilando gli scontrini, e di far rispettare il "profilo di consumo" del cliente. 
+Ogni volta che un articolo viene passato alla cassa, il software deve identificare l'articolo, acquisirne il costo, verificare se il cliente ha disponibilità di punti, e verificare se il limite di consumo imposto per quella categoria di limite è stato raggiunto o meno dal cliente. 
+
+La '''gestione clienti''' amministra i dati associati ad ogni tessera. Ovvero, i punti mensili, quelli attuali, la scadenza della tessere, i limiti di consumo mensili e l'utilizzo corrente dei limiti. 
+La ricarica mensile dei punti può essere gestita tramite un semplice programma esterno, che ricarica del dovuto (o fa scadere) ogni tessera una volta al mese.
+
+Come i punti mensili ed i limiti debbano essere calcolati è fuori dagli scopi del POS. Il database sarà comunque strutturato in modo abbastanza semplice ed aperto da poter essere acceduto da eventuali future applicazioni di terze.
+
+== Origini del software ==
+Il software è basato su un precedente programma open-source, Lemon POS http://lemonpos.org/, sviluppato da Miguel Chavez Gamboa. Il gruppo software del progetto emporio ha modificato Lemon POS in modo da renderlo adatto ad un negozio molto speciale, dove non circola denaro, non esistono acquisti ma donazioni, e dove i clienti non sono solo "numeri"...
+
+== Cos'è Portobello, l'emporio sociale di Modena ==
+Un Progetto di comunità contro la crisi: questo, in sintesi, l’obiettivo di “Portobello”, la risposta concreta del volontariato modenese ai bisogni delle famiglie in difficoltà.
+
+È come un supermarket perché si fa la spesa, però non si paga in euro ma con dei punti caricati su una tessera. L'accesso ed i punti vengono assegnati dai Servizi sociali del comune di Modena.
+
+=== Starting Points ===
+
+ * TracGuide --  Built-in Documentation
+ * [http://trac.edgewall.org/ The Trac project] -- Trac Open Source Project
+ * [http://trac.edgewall.org/wiki/TracFaq Trac FAQ] -- Frequently Asked Questions
+ * TracSupport --  Trac Support
+
+For a complete list of local wiki pages, see TitleIndex.
+
